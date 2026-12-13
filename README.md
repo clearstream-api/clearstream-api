@@ -3,7 +3,7 @@
 **Zero-login, 256 MB RAM pure-HTTP web data infrastructure for AI agents, Clay.com, Make.com, n8n, LangChain, CrewAI, and Python — up to 4× cheaper than #1 Apify Store rivals (`$0.09–$4.50 / 1,000 items`, `$0` on failed or unchanged items).**
 
 [![Apify Store — 20 Live Scrapers](https://img.shields.io/badge/Apify_Store-20_Live_Scrapers_($5/mo_Free)-00C853?style=for-the-badge)](https://apify.com/clearstream)
-[![PyPI — clearstream-data](https://img.shields.io/badge/PyPI-clearstream--data_v1.0.0-3776AB?style=for-the-badge&logo=pypi&logoColor=white)](https://pypi.org/project/clearstream-data/)
+[![PyPI — clearstream-data](https://img.shields.io/badge/PyPI-clearstream--data_v1.1.0-3776AB?style=for-the-badge&logo=pypi&logoColor=white)](https://pypi.org/project/clearstream-data/)
 [![npm — clearstream-mcp](https://img.shields.io/badge/npm-clearstream--mcp_v1.4.0-CB3837?style=for-the-badge&logo=npm&logoColor=white)](https://www.npmjs.com/package/clearstream-mcp)
 [![n8n Official Workflow #24701](https://img.shields.io/badge/n8n_Official-Workflow_%2324701-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)](https://n8n.io/workflows/24701)
 
