@@ -16,6 +16,7 @@
 | **[`clearstream-data`](https://pypi.org/project/clearstream-data/)** | **PyPI (Python, 0 deps)** | `pip install clearstream-data && clearstream geo https://stripe.com` |
 | **[AI Search (GEO) & `/llms.txt` Audit](https://github.com/marketplace/actions/ai-search-geo-llms-txt-technical-seo-audit)** | **GitHub Marketplace + npm** | `uses: clearstream-api/llms-txt-geo-audit@v1` · `npx llms-txt-geo-audit https://stripe.com` |
 | **[Shopify Store App Stack & Price Monitor](https://github.com/marketplace/actions/shopify-store-app-stack-price-monitor)** | **GitHub Marketplace + npm** | `uses: clearstream-api/shopify-store-spy@v1` · `npx shopify-store-spy https://www.allbirds.com` |
+| **[Email DNS & DMARC/SPF Deliverability Audit](https://github.com/clearstream-api/email-dns-audit)** | **GitHub Action + npm (`0` deps)** | `uses: clearstream-api/email-dns-audit@v1` · `npx email-dns-audit stripe.com` |
 | **[`clearstream-mcp`](https://github.com/clearstream-api/clearstream-mcp)** | **Official MCP Registry + npm** | `npx -y clearstream-mcp` (Claude Desktop, Cursor, Windsurf, Cline, CrewAI) |
 | **[`n8n-nodes-clearstream`](https://www.npmjs.com/package/n8n-nodes-clearstream)** | **Official n8n Community + `#24701`** | Install `n8n-nodes-clearstream` or import [Workflow #24701](https://n8n.io/workflows/24701) |
 
