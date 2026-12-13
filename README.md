@@ -4,7 +4,7 @@
 
 [![Apify Store — 20 Live Scrapers](https://img.shields.io/badge/Apify_Store-20_Live_Scrapers_($5/mo_Free)-00C853?style=for-the-badge)](https://apify.com/clearstream)
 [![PyPI — clearstream-data](https://img.shields.io/badge/PyPI-clearstream--data_v1.0.0-3776AB?style=for-the-badge&logo=pypi&logoColor=white)](https://pypi.org/project/clearstream-data/)
-[![npm — clearstream-mcp](https://img.shields.io/badge/npm-clearstream--mcp_v1.3.0-CB3837?style=for-the-badge&logo=npm&logoColor=white)](https://www.npmjs.com/package/clearstream-mcp)
+[![npm — clearstream-mcp](https://img.shields.io/badge/npm-clearstream--mcp_v1.4.0-CB3837?style=for-the-badge&logo=npm&logoColor=white)](https://www.npmjs.com/package/clearstream-mcp)
 [![n8n Official Workflow #24701](https://img.shields.io/badge/n8n_Official-Workflow_%2324701-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)](https://n8n.io/workflows/24701)
 
 ---
@@ -19,7 +19,7 @@
 | **[Email DNS & DMARC/SPF Deliverability Audit](https://github.com/marketplace/actions/email-dns-dmarc-spf-deliverability-audit)** | **GitHub Marketplace + npm (`0` deps)** | `uses: clearstream-api/email-dns-audit@v1` · `npx email-dns-audit stripe.com` |
 | **[SEC EDGAR Form 4 Insider & 8-K/10-K Monitor](https://github.com/marketplace/actions/sec-edgar-form-4-insider-8-k-10-k-monitor)** | **GitHub Marketplace + npm (`0` deps)** | `uses: clearstream-api/sec-edgar-watch@v1` · `npx sec-edgar-watch NVDA AAPL` |
 | **[Greenhouse, Lever & Ashby ATS Jobs Monitor](https://github.com/marketplace/actions/greenhouse-lever-ashby-ats-jobs-monitor)** | **GitHub Marketplace + npm (`0` deps)** | `uses: clearstream-api/ats-jobs-monitor@v1` · `npx ats-jobs-monitor stripe:greenhouse linear:ashby` |
-| **[`clearstream-mcp`](https://github.com/clearstream-api/clearstream-mcp)** | **Official MCP Registry + npm** | `npx -y clearstream-mcp` (Claude Desktop, Cursor, Windsurf, Cline, CrewAI) |
+| **[`clearstream-mcp`](https://github.com/clearstream-api/clearstream-mcp)** | **Official MCP Registry + npm** | `npx -y clearstream-mcp` (**5 free zero-key tools** + 20 cloud scrapers for Claude, Cursor, Windsurf, Cline) |
 | **[`n8n-nodes-clearstream`](https://www.npmjs.com/package/n8n-nodes-clearstream)** | **Official n8n Community + `#24701`** | Install `n8n-nodes-clearstream` or import [Workflow #24701](https://n8n.io/workflows/24701) |
 
 ---
